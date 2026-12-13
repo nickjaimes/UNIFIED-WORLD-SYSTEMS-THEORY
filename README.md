@@ -329,3 +329,12 @@ Join us in building a unified, conscious, and ethical future.
 </div><div align="center">
   <sub>Built with ❤️ by the Triune Research Community | Powered by DeepSeek AI</sub>
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. The Three Worlds Are One: A Unified Theory of Existence"`
+2. `2. COMPREHENSIVE DEEP DIVE: THE TRIUNE UNIFICATION THEORY`
+3. `3. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+4. `4. COMPREHENSIVE WHITEPAPER`
